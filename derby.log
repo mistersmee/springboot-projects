@@ -1,0 +1,13 @@
+----------------------------------------------------------------
+Mon Nov 10 20:05:25 IST 2025:
+Booting Derby version The Apache Software Foundation - Apache Derby - 10.16.1.1 - (1901046): instance a816c00e-019a-6e31-7126-0000031ec540 
+on database directory memory:/home/smee/dl/git/springboot_projects/f57a6181-fd11-4973-823e-3cb9cc5dff3d with class loader jdk.internal.loader.ClassLoaders$AppClassLoader@639fee48 
+Loaded from file:/home/smee/.m2/repository/org/apache/derby/derby/10.16.1.1/derby-10.16.1.1.jar
+java.vendor=Eclipse Adoptium
+java.runtime.version=21.0.9+10-LTS
+user.dir=/home/smee/dl/git/springboot_projects
+os.name=Linux
+os.arch=amd64
+os.version=6.17.7-zen1-1-zen
+derby.system.home=null
+Database Class Loader started - derby.database.classpath=''
